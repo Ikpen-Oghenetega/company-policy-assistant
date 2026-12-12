@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+google-genai
+sentence-transformers
+chromadb
+python-dotenv
+pydantic
+pandas
+openpyxl
+httpx
+pytest

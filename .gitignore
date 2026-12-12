@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+
+# Allow example environment file
+!.env.example
+
+# Vector database
+chroma_db/
+data/chroma_db/
+
+# Generated files
+.ipynb_checkpoints/
+*.db

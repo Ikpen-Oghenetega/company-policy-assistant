@@ -1,0 +1,30 @@
+﻿id,question,answered,answer,citations,outcome,notes
+1,How many days of annual leave do full-time employees receive after probation?,True,Full-time employees receive 20 working days of paid annual leave per calendar year after completing probation. Employees with more than 5 years of continuous service receive 25 working days.,01_annual_leave_policy#3,correct,Answer content and expected citations are correct.
+2,"How many unused annual leave days can employees carry over, and when must they use them?",,,,incorrect,"Evaluation/API error: Server error '500 Internal Server Error' for url 'http://127.0.0.1:8000/ask'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+3,When must an employee provide a medical certificate for sick leave?,,,,incorrect,"Evaluation/API error: Server error '500 Internal Server Error' for url 'http://127.0.0.1:8000/ask'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+4,How many days per week must hybrid employees work from the Lagos office?,,,,incorrect,"Evaluation/API error: Server error '500 Internal Server Error' for url 'http://127.0.0.1:8000/ask'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+5,How far in advance must international business travel be requested?,,,,incorrect,"Evaluation/API error: Server error '500 Internal Server Error' for url 'http://127.0.0.1:8000/ask'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+6,How long do employees have to submit expense reimbursement claims?,,,,incorrect,"Evaluation/API error: Server error '500 Internal Server Error' for url 'http://127.0.0.1:8000/ask'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+7,What should an employee do if their company laptop is stolen?,,,,incorrect,"Evaluation/API error: Server error '500 Internal Server Error' for url 'http://127.0.0.1:8000/ask'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+8,What is the annual learning and development budget for permanent employees?,,,,incorrect,"Evaluation/API error: Server error '500 Internal Server Error' for url 'http://127.0.0.1:8000/ask'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+9,How much paternity leave do fathers and partners receive?,,,,incorrect,"Evaluation/API error: Server error '500 Internal Server Error' for url 'http://127.0.0.1:8000/ask'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+10,"A supplier gives an employee a gift worth NGN25,000. What should the employee do?",,,,incorrect,"Evaluation/API error: Server error '500 Internal Server Error' for url 'http://127.0.0.1:8000/ask'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+11,"An employee books a domestic hotel for NGN70,000 per night and submits a claim above NGN50,000. Is the hotel within the limit, and whose approval is required for the claim?",,,,incorrect,"Evaluation/API error: Server error '500 Internal Server Error' for url 'http://127.0.0.1:8000/ask'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+12,"An employee completes a NGN300,000 certification paid for by the company and resigns within 12 months of completing it. How much must they repay? What happens to their accrued unused annual leave?",,,,incorrect,"Evaluation/API error: Server error '500 Internal Server Error' for url 'http://127.0.0.1:8000/ask'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+13,What percentage of an employee's salary does the company contribute to their pension?,,,,incorrect,"Evaluation/API error: Server error '500 Internal Server Error' for url 'http://127.0.0.1:8000/ask'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+14,Can employees bring their dogs to the office?,,,,incorrect,"Evaluation/API error: Server error '500 Internal Server Error' for url 'http://127.0.0.1:8000/ask'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+15,When do employee stock options vest?,,,,incorrect,"Evaluation/API error: Server error '500 Internal Server Error' for url 'http://127.0.0.1:8000/ask'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
